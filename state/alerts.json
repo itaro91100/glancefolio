@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "updatedAt": 1795958456698,
+  "updatedAt": 1795958584082,
   "source": "CG",
   "prices": {
     "BTC": {
-      "price": 58938,
-      "change24h": -0.3177793420947454
+      "price": 58945,
+      "change24h": -0.3205914053451134
     },
     "ETH": {
-      "price": 1635.14,
-      "change24h": -0.5382187918581043
+      "price": 1635.31,
+      "change24h": -0.5326775488609321
     },
     "SOL": {
-      "price": 70.64,
-      "change24h": -0.03446159021368341
+      "price": 70.71,
+      "change24h": 0.05377635645840655
     }
   },
   "alerts": [
@@ -31,7 +31,7 @@
       "direction": "below",
       "price": 70,
       "armed": true,
-      "firedAt": 1795940781037
+      "firedAt": null
     },
     {
       "id": "BTC-below",
