@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "updatedAt": 1796638273684,
+  "updatedAt": 1796639196948,
   "source": "CG",
   "prices": {
     "BTC": {
-      "price": 47990,
-      "change24h": 7.356140122094996
+      "price": 47983,
+      "change24h": 6.71006056356738
     },
     "ETH": {
-      "price": 1499.76,
-      "change24h": 6.332140503679895
+      "price": 1495.33,
+      "change24h": 5.787147958303804
     },
     "SOL": {
-      "price": 62.67,
-      "change24h": 5.409157892125624
+      "price": 62.56,
+      "change24h": 4.238067802862858
     }
   },
   "alerts": [
